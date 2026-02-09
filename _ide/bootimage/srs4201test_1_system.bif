@@ -1,0 +1,12 @@
+/* /tmp/bootgen_srs4201test_1_system6294633065965545609/sd_card_temp/boot.bif */
+/* Command to create bitstream .bin file:       */
+/*   bootgen -image <bif_file> -split bin -w    */
+/* Command to create BOOT.BIN file:             */
+/*   bootgen  -image <bif_file> -w -o i BOOT.BIN */
+/*LiDAR_wrapper*/
+the_ROM_image:
+{
+ [bootloader] /home/juney/workspace/G32_EM_proj/G32_B1_R200/g32_b1_srs_ila/LiDAR_wrapper/export/LiDAR_wrapper/sw/LiDAR_wrapper/boot/fsbl.elf
+ /home/juney/workspace/G32_EM_proj/G32_B1_R200/g32_b1_srs_ila/srs4201test_1/_ide/bitstream/LiDAR_wrapper.bit
+ /home/juney/workspace/G32_EM_proj/G32_B1_R200/g32_b1_srs_ila/srs4201test_1/Debug/srs4201test_1.elf
+}
